@@ -12,6 +12,6 @@ window.FABRICANTES = [
   { id: "fiat", nome: "Fiat", pais: "Itália" },
   { id: "ford", nome: "Ford", pais: "Estados Unidos" },
   { id: "hyundai", nome: "Hyundai", pais: "Coreia do Sul" },
-  { id: "toyota", nome: "Toyota", pais: "Japão", logo: "img/logos/Logo-Toyota(1).png" },
+  { id: "toyota", nome: "Toyota", pais: "Japão", logo: "img/logos/Logo_Toyota.png" },
   { id: "volkswagen", nome: "Volkswagen", pais: "Alemanha" }
 ];
