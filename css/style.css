@@ -7,7 +7,7 @@ a{color:var(--link)}
 h1,h2,.marca{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.05}
 h1{font-size:clamp(2.2rem,6vw,4rem)}
 .topo{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding:14px max(16px,calc((100% - 1100px)/2));background:var(--painel);border-bottom:4px solid var(--faixa)}
-.marca{font-size:1.7rem;color:var(--texto);text-decoration:none}
+.marca{font-size:1.7rem;color:var(--linha);text-decoration:none}
 nav{display:flex;gap:20px}
 nav a{color:var(--texto_inferior);text-decoration:none;font-weight:600}
 nav a[aria-current]{color:var(--texto);border-bottom:3px solid var(--link)}
